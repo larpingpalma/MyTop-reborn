@@ -63,7 +63,7 @@ process you picked even as usage shifts beneath it.
 ## Install
 
 ```bash
-git clone https://github.com/palma-ipa/MyTop-reborn.git
+git clone https://github.com/larpingpalma/MyTop-reborn.git
 cd MyTop-reborn
 cargo build --release
 ```
